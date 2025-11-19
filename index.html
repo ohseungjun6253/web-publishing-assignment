@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>독서 감상문 갤러리</title>
+    <link rel="stylesheet" href="books.css">
+</head>
+<body>
+    <header>
+        <h1>독서 감상문 갤러리(필독도서 30선)</h1>
+        <p>책 표지를 클릭하면 상세 정보가 나옵니다.</p>
+    </header>
+
+    <nav class="category-nav">
+        <ul>
+            <li><a href="#category-korean">한국문학</a></li>
+            <li><a href="#category-world">세계문학</a></li>
+            <li><a href="#category-modern">대중적인 현대문학</a></li>
+            <li><a href="#category-humanities">인문/사회/과학</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="category-korean" class="book-category">
+            <h2>한국문학</h2>
+            <div class="book-grid">
+                <figure id="book1" class="book-card modal-trigger" data-modal-target="#modal-book1">
+                    <img src="images/book1.jpg" alt="우리들의 일그러진 영웅" class="book-cover">
+                    <figcaption>우리들의 일그러진 영웅<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book2" class="book-card modal-trigger" data-modal-target="#modal-book2">
+                    <img src="images/book2.jpg" alt="난장이가 쏘아올린 작은 공" class="book-cover">
+                    <figcaption>난장이가 쏘아올린 작은 공<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book3" class="book-card modal-trigger" data-modal-target="#modal-book3">
+                    <img src="images/book3.jpg" alt="광장" class="book-cover">
+                    <figcaption>광장<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book4" class="book-card modal-trigger" data-modal-target="#modal-book4">
+                    <img src="images/book4.jpg" alt="괭이부리말 아이들" class="book-cover">
+                    <figcaption>괭이부리말 아이들<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book5" class="book-card modal-trigger" data-modal-target="#modal-book5">
+                    <img src="images/book5.jpg" alt="몽실언니" class="book-cover">
+                    <figcaption>몽실언니<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book6" class="book-card modal-trigger" data-modal-target="#modal-book6">
+                    <img src="images/book6.jpg" alt="가시고기" class="book-cover">
+                    <figcaption>가시고기<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book7" class="book-card modal-trigger" data-modal-target="#modal-book7">
+                    <img src="images/book7.jpg" alt="동백꽃" class="book-cover">
+                    <figcaption>동백꽃<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book8" class="book-card modal-trigger" data-modal-target="#modal-book8">
+                    <img src="images/book8.jpg" alt="메밀꽃 필 무렵" class="book-cover">
+                    <figcaption>메밀꽃 필 무렵<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="category-world" class="book-category">
+            <h2>세계문학</h2>
+            <div class="book-grid">
+                <figure id="book9" class="book-card modal-trigger" data-modal-target="#modal-book9">
+                    <img src="images/book9.jpg" alt="데미안" class="book-cover">
+                    <figcaption>데미안<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book10" class="book-card modal-trigger" data-modal-target="#modal-book10">
+                    <img src="images/book10.jpg" alt="호밀밭의 파수꾼" class="book-cover">
+                    <figcaption>호밀밭의 파수꾼<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book11" class="book-card modal-trigger" data-modal-target="#modal-book11">
+                    <img src="images/book11.jpg" alt="1984" class="book-cover">
+                    <figcaption>1984<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book12" class="book-card modal-trigger" data-modal-target="#modal-book12">
+                    <img src="images/book12.jpg" alt="동물농장" class="book-cover">
+                    <figcaption>동물농장<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book13" class="book-card modal-trigger" data-modal-target="#modal-book13">
+                    <img src="images/book13.jpg" alt="이방인" class="book-cover">
+                    <figcaption>이방인<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book14" class="book-card modal-trigger" data-modal-target="#modal-book14">
+                    <img src="images/book14.jpg" alt="죄와 벌" class="book-cover">
+                    <figcaption>죄와 벌<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book15" class="book-card modal-trigger" data-modal-target="#modal-book15">
+                    <img src="images/book15.jpg" alt="수레바퀴 밑에서" class="book-cover">
+                    <figcaption>수레바퀴 밑에서<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="category-modern" class="book-category">
+            <h2>대중적인 현대문학</h2>
+            <div class="book-grid">
+                <figure id="book16" class="book-card modal-trigger" data-modal-target="#modal-book16">
+                    <img src="images/book16.jpg" alt="모모" class="book-cover">
+                    <figcaption>모모<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book17" class="book-card modal-trigger" data-modal-target="#modal-book17">
+                    <img src="images/book17.jpg" alt="나의 라임 오렌지 나무" class="book-cover">
+                    <figcaption>나의 라임 오렌지 나무<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book18" class="book-card modal-trigger" data-modal-target="#modal-book18">
+                    <img src="images/book18.jpg" alt="갈매기의 꿈" class="book-cover">
+                    <figcaption>갈매기의 꿈<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book19" class="book-card modal-trigger" data-modal-target="#modal-book19">
+                    <img src="images/book19.jpg" alt="모리와 함께 한 화요일" class="book-cover">
+                    <figcaption>모리와 함께 한 화요일<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book20" class="book-card modal-trigger" data-modal-target="#modal-book20">
+                    <img src="images/book20.jpg" alt="연금술사" class="book-cover">
+                    <figcaption>연금술사<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book21" class="book-card modal-trigger" data-modal-target="#modal-book21">
+                    <img src="images/book21.jpg" alt="죽은 시인의 사회" class="book-cover">
+                    <figcaption>죽은 시인의 사회<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book22" class="book-card modal-trigger" data-modal-target="#modal-book22">
+                    <img src="images/book22.jpg" alt="나무를 심은 사람" class="book-cover">
+                    <figcaption>나무를 심은 사람<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="category-humanities" class="book-category">
+            <h2>인문/사회/과학</h2>
+            <div class="book-grid">
+                <figure id="book23" class="book-card modal-trigger" data-modal-target="#modal-book23">
+                    <img src="images/book23.jpg" alt="정의란 무엇인가" class="book-cover">
+                    <figcaption>정의란 무엇인가<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book24" class="book-card modal-trigger" data-modal-target="#modal-book24">
+                    <img src="images/book24.jpg" alt="소크라테스의 변론" class="book-cover">
+                    <figcaption>소크라테스의 변론<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book25" class="book-card modal-trigger" data-modal-target="#modal-book25">
+                    <img src="images/book25.jpg" alt="예루살렘의 아이히만" class="book-cover">
+                    <figcaption>예루살렘의 아이히만<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book26" class="book-card modal-trigger" data-modal-target="#modal-book26">
+                    <img src="images/book26.jpg" alt="개인주의자 선언" class="book-cover">
+                    <figcaption>개인주의자 선언<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book27" class="book-card modal-trigger" data-modal-target="#modal-book27">
+                    <img src="images/book27.jpg" alt="총, 균, 쇠" class="book-cover">
+                    <figcaption>총, 균, 쇠<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book28" class="book-card modal-trigger" data-modal-target="#modal-book28">
+                    <img src="images/book28.jpg" alt="이기적 유전자" class="book-cover">
+                    <figcaption>이기적 유전자<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book29" class="book-card modal-trigger" data-modal-target="#modal-book29">
+                    <img src="images/book29.jpg" alt="코스모스" class="book-cover">
+                    <figcaption>코스모스<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+                <figure id="book30" class="book-card modal-trigger" data-modal-target="#modal-book30">
+                    <img src="images/book30.jpg" alt="사피엔스" class="book-cover">
+                    <figcaption>사피엔스<br><span>(감상문 쓰기)</span></figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Book Gallery Project</p>
+        <address>문의: <a href="mailto:enternasnow@hanyang.ac.kr">enternasnow@hanyang.ac.kr</a></address>
+        <p>&copy; 2025 Web Publishing</p>
+    </footer>
+
+    <div id="modal-book1" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>우리들의 일그러진 영웅</h2>
+                    <p class="book-intro">학급이라는 작은 사회를 통해 권력의 본질과 집단의 속성을 날카롭게 파헤칩니다.</p>
+                    <div class="impression-wrapper" data-book-id="book1">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>이문열</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=우리들의+일그러진+영웅" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book1.jpg" alt="우리들의 일그러진 영웅">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="modal-book2" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>난장이가 쏘아올린 작은 공</h2>
+                    <p class="book-intro">1970년대 도시 재개발 문제와 산업화의 그늘 속에서 살아가는 소외된 이들의 아픔을 그립니다.</p>
+                    <div class="impression-wrapper" data-book-id="book2">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>조세희</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=난장이가+쏘아올린+작은+공" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book2.jpg" alt="난장이가 쏘아올린 작은 공">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book3" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>광장</h2>
+                    <p class="book-intro">남과 북, 이념의 대립 속에서 진정한 자유와 삶의 의미를 고뇌하는 한 지식인의 이야기입니다.</p>
+                    <div class="impression-wrapper" data-book-id="book3">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>최인훈</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=광장" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book3.jpg" alt="광장">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book4" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>괭이부리말 아이들</h2>
+                    <p class="book-intro">가난한 달동네 아이들이 서로의 상처를 보듬고 공동체를 이루며 성장하는 과정을 따뜻하게 그립니다.</p>
+                    <div class="impression-wrapper" data-book-id="book4">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>김중미</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=괭이부리말+아이들" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book4.jpg" alt="괭이부리말 아이들">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book5" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>몽실언니</h2>
+                    <p class="book-intro">한국전쟁 전후의 힘겨운 시대를 꿋꿋하게 살아낸 소녀, 몽실이의 눈물겹지만 강인한 생명력.</p>
+                    <div class="impression-wrapper" data-book-id="book5">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>권정생</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=몽실언니" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book5.jpg" alt="몽실언니">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book6" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>가시고기</h2>
+                    <p class="book-intro">백혈병에 걸린 아들을 살리기 위한 아버지의 헌신적인 사랑과 희생을 그린, 눈물샘을 자극하는 소설.</p>
+                    <div class="impression-wrapper" data-book-id="book6">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>조창인</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=가시고기" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book6.jpg" alt="가시고기">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book7" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>동백꽃</h2>
+                    <p class="book-intro">순박한 시골 소년과 소녀의 풋풋한 사랑을 해학적으로 그려낸 한국 단편 문학의 백미.</p>
+                    <div class="impression-wrapper" data-book-id="book7">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>김유정</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=김유정+동백꽃" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book7.jpg" alt="동백꽃">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book8" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>메밀꽃 필 무렵</h2>
+                    <p class="book-intro">달빛 아래 흐드러진 메밀꽃밭을 배경으로, 유랑하는 장돌뱅이의 삶과 애환을 시적으로 담아냈습니다.</p>
+                    <div class="impression-wrapper" data-book-id="book8">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>이효석</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=메밀꽃+필+무렵" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book8.jpg" alt="메밀꽃 필 무렵">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book9" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>데미안</h2>
+                    <p class="book-intro">'알을 깨고 나오는 새'처럼, 소년이 자신만의 세계를 찾아 고통스럽게 성장해 나가는 과정을 그립니다.</p>
+                    <div class="impression-wrapper" data-book-id="book9">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>헤르만 헤세</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=데미안" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book9.jpg" alt="데미안">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book10" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>호밀밭의 파수꾼</h2>
+                    <p class="book-intro">위선적인 어른들의 세계에 반항하는 10대 소년 '홀든 콜필드'의 고독과 방황을 솔직하게 담았습니다.</p>
+                    <div class="impression-wrapper" data-book-id="book10">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>J.D. 샐린저</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=호밀밭의+파수꾼" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book10.jpg" alt="호밀밭의 파수꾼">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book11" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>1984</h2>
+                    <p class="book-intro">'빅 브라더'가 모든 것을 감시하는 전체주의 사회를 통해, 진실과 자유의 중요성을 경고하는 디스토피아 소설.</p>
+                    <div class="impression-wrapper" data-book-id="book11">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>조지 오웰</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=1984" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book11.jpg" alt="1984">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book12" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>동물농장</h2>
+                    <p class="book-intro">동물들의 혁명과 타락을 통해, 권력이 어떻게 변질되고 이상이 무너지는지를 보여주는 날카로운 우화.</p>
+                    <div class="impression-wrapper" data-book-id="book12">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>조지 오웰</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=동물농장" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book12.jpg" alt="동물농장">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book13" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>이방인</h2>
+                    <p class="book-intro">세상의 부조리와 관습에 타협하지 않고 이방인으로 살아간 한 남자를 통해 실존의 의미를 묻습니다.</p>
+                    <div class="impression-wrapper" data-book-id="book13">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>알베르 카뮈</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=이방인" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book13.jpg" alt="이방인">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book14" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>죄와 벌</h2>
+                    <p class="book-intro">'비범한 인간은 범죄를 저질러도 되는가?'라는 질문을 던지며, 죄의식과 구원의 문제를 깊이 있게 탐구합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book14">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>도스토옙스키</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=죄와+벌" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book14.jpg" alt="죄와 벌">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book15" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>수레바퀴 밑에서</h2>
+                    <p class="book-intro">과도한 경쟁과 억압적인 교육 시스템 속에서 한 예민한 영혼이 어떻게 파괴되어 가는지를 보여줍니다.</p>
+                    <div class="impression-wrapper" data-book-id="book15">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>헤르만 헤세</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=수레바퀴+밑에서" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book15.jpg" alt="수레바퀴 밑에서">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book16" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>모모</h2>
+                    <p class="book-intro">시간을 훔쳐가는 '회색 신사'들로부터 사람들의 시간을 되찾아주는 소녀 모모의 신비로운 이야기.</p>
+                    <div class="impression-wrapper" data-book-id="book16">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>미하엘 엔데</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=모모" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book16.jpg" alt="모모">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book17" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>나의 라임 오렌지 나무</h2>
+                    <p class="book-intro">상처 많은 5살 소년 '제제'가 라임 오렌지 나무 '밍기뉴'와 교감하며 아픔을 딛고 성장하는 이야기.</p>
+                    <div class="impression-wrapper" data-book-id="book17">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>바스콘셀로스</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=나의+라임+오렌지+나무" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book17.jpg" alt="나의 라임 오렌지 나무">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book18" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>갈매기의 꿈</h2>
+                    <p class="book-intro">'먹는 것'이 아닌 '나는 것' 자체를 위해 비상하는 갈매기 조나단을 통해, 꿈과 자아실현의 가치를 전합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book18">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>리처드 바크</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=갈매기의+꿈" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book18.jpg" alt="갈매기의 꿈">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book19" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>모리와 함께 한 화요일</h2>
+                    <p class="book-intro">죽음을 앞둔 노교수 '모리'가 제자에게 들려주는 삶, 죽음, 사랑에 관한 마지막 수업.</p>
+                    <div class="impression-wrapper" data-book-id="book19">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>미치 앨봄</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=모리와+함께+한+화요일" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book19.jpg" alt="모리와 함께 한 화요일">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book20" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>연금술사</h2>
+                    <p class="book-intro">'자아의 신화'를 찾아 떠나는 양치기 소년 산티아고의 여정을 통해 꿈을 따르는 용기를 이야기합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book20">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>파울로 코엘료</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=연금술사" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book20.jpg" alt="연금술사">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book21" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>죽은 시인의 사회</h2>
+                    <p class="book-intro">"카르페 디엠(현재를 즐겨라)!" 억압적인 학교에서 학생들에게 '자신만의 시'를 쓰라고 격려하는 키팅 선생님.</p>
+                    <div class="impression-wrapper" data-book-id="book21">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>N.H. 클라인바움</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=죽은+시인의+사회" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book21.jpg" alt="죽은 시인의 사회">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book22" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>나무를 심은 사람</h2>
+                    <p class="book-intro">황무지에 홀로 묵묵히 나무를 심어 거대한 숲을 만들어낸 한 노인의 위대하고 감동적인 실화.</p>
+                    <div class="impression-wrapper" data-book-id="book22">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>장 지오노</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=나무를+심은+사람" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book22.jpg" alt="나무를 심은 사람">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book23" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>정의란 무엇인가</h2>
+                    <p class="book-intro">'공리주의', '자유지상주의' 등 다양한 사례를 통해 '정의'에 대한 치열한 고민을 하도록 이끄는 철학 입문서.</p>
+                    <div class="impression-wrapper" data-book-id="book23">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>마이클 샌델</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=정의란+무엇인가" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book23.jpg" alt="정의란 무엇인가">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book24" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>소크라테스의 변론</h2>
+                    <p class="book-intro">"악법도 법이다"가 아닌, 죽음 앞에서도 자신의 신념과 진리를 당당하게 변호한 소크라테스의 마지막 연설.</p>
+                    <div class="impression-wrapper" data-book-id="book24">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>플라톤</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=소크라테스의+변론" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book24.jpg" alt="소크라테스의 변론">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book25" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>예루살렘의 아이히만</h2>
+                    <p class="book-intro">악명 높은 나치 전범 아이히만을 통해 '생각하지 않음'이 얼마나 끔찍한 악을 초래하는지 분석합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book25">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>한나 아렌트</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=예루살렘의+아이히만" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book25.jpg" alt="예루살렘의 아이히만">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book26" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>개인주의자 선언</h2>
+                    <p class="book-intro">현직 판사가 한국 사회의 집단주의 문화를 비판하며, 타인에게 피해 주지 않고 자신을 존중하는 '합리적 개인주의'를 제안합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book26">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>문유석</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=개인주의자+선언" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book26.jpg" alt="개인주의자 선언">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book27" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>총, 균, 쇠</h2>
+                    <p class="book-intro">왜 어떤 민족은 다른 민족을 지배하게 되었는가? 인종이 아닌 '환경'이 역사를 결정했다는 것을 방대한 증거로 증명합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book27">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>재레드 다이아몬드</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=총+균+쇠" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book27.jpg" alt="총, 균, 쇠">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book28" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>이기적 유전자</h2>
+                    <p class="book-intro">인간은 유전자의 생존을 위한 '운반 기계'에 불과하다는 충격적인 관점으로 생명과 진화의 본질을 탐구합니다.</p>
+                    <div class="impression-wrapper" data-book-id="book28">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>리처드 도킨스</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=이기적+유전자" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book28.jpg" alt="이기적 유전자">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book29" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>코스모스</h2>
+                    <p class="book-intro">광활한 우주 속에서 인간이라는 존재의 의미를 되새기게 하는, 과학의 경이로움과 인문학적 감성이 담긴 최고의 교양서.</p>
+                    <div class="impression-wrapper" data-book-id="book29">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>칼 세이건</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://smartstore.naver.com/todaybooks/products/12542617478" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book29.jpg" alt="코스모스">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-book30" class="modal-backdrop modal-hidden">
+        <div class="modal-content">
+            <button class="modal-close-button">&times;</button>
+            <div class="modal-body">
+                <div class="modal-text">
+                    <h2>사피엔스</h2>
+                    <p class="book-intro">인지혁명, 농업혁명, 과학혁명을 거쳐 '사피엔스'가 어떻게 지구를 정복했는지 이야기하는 거대한 인류사.</p>
+                    <div class="impression-wrapper" data-book-id="book30">
+                        <h3>나의 감상</h3>
+                        <div class="impression-read-view">
+                            <p class="impression-display"></p>
+                            <button type="button" class="edit-button">감상 수정하기</button>
+                        </div>
+                        <div class="impression-edit-view">
+                            <textarea class="impression-textarea" placeholder="이곳에 감상을 입력하세요..."></textarea>
+                            <button type="button" class="save-button">감상 저장하기</button>
+                            <span class="save-feedback"></span>
+                        </div>
+                    </div>
+                    <h3>도서 정보</h3>
+                    <dl class="book-info">
+                        <dt>저자</dt> <dd>유발 하라리</dd>
+                    </dl>
+                </div>
+                <div class="modal-image">
+                    <a href="https://search.shopping.naver.com/book/search?query=사피엔스" target="_blank" title="네이버 북스에서 자세히 보기">
+                        <img src="images/book30.jpg" alt="사피엔스">
+                    </a>
+                    <figcaption class="image-caption">(책 표지를 클릭하면 구매 사이트로 이동합니다)</figcaption>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="books.js"></script>
+</body>
+</html>
