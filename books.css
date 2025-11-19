@@ -1,0 +1,315 @@
+/* [테마 변경] 구글 폰트 (Playfair Display, Noto Sans KR) 불러오기 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Playfair+Display:wght@700&display=swap');
+
+/* 기본 스타일 및 폰트 설정 */
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.7;
+    margin: 0; padding: 0;
+    
+    /* 나무 질감 배경 */
+    background-color: #3a2e2c; 
+    background-image: url('images/wood-texture.jpg'); 
+    background-repeat: repeat; 
+    background-attachment: fixed; 
+    
+    color: #333; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+/* 헤더 스타일 */
+header {
+    background-color: #3a2e2c; 
+    background-image: linear-gradient(to bottom, #4a3c3a, #3a2e2c);
+    color: #fdfaf3; 
+    padding: 2rem 1rem 1rem; /* 하단 패딩 줄임 */
+    text-align: center;
+    /* position: sticky 제거 (nav가 sticky 역할을 함) */
+}
+header h1 { 
+    margin: 0; 
+    font-size: 2.5em; 
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+header p { 
+    margin: 5px 0 0 0; 
+    font-size: 1.1em; 
+    opacity: 0.9; 
+}
+
+/* [신규] 카테고리 내비게이션 스타일 */
+.category-nav {
+    background-color: #2e2524; /* 헤더보다 약간 더 어두운 갈색 */
+    border-top: 1px solid #5c4b49;
+    border-bottom: 2px solid #b08d57; /* 금색 테두리 */
+    position: sticky; /* 스크롤 시 상단 고정 */
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.category-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap; /* 화면 좁을 때 줄바꿈 */
+}
+
+.category-nav li {
+    margin: 0;
+}
+
+.category-nav a {
+    display: block;
+    padding: 1rem 1.5rem;
+    color: #e0dacc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-size: 1.05em;
+}
+
+.category-nav a:hover {
+    color: #b08d57; /* 금색 포인트 */
+    background-color: rgba(255, 255, 255, 0.05); /* 살짝 밝게 */
+}
+
+/* 메인 콘텐츠 영역 */
+main {
+    flex-grow: 1; 
+    width: 100%;
+    max-width: 1400px; 
+    margin: 20px auto 0 auto; 
+    padding: 0 30px; 
+}
+
+/* [신규] 카테고리 섹션 스타일 */
+section.book-category {
+    margin-bottom: 60px; /* 섹션 간 간격 */
+    /* [핵심] 내비게이션 클릭 시 헤더에 가려지지 않게 여백 확보 */
+    scroll-margin-top: 160px; 
+}
+
+section.book-category h2 {
+    color: #fdfaf3; /* 제목은 밝은 색으로 */
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    border-bottom: 1px solid #b08d57; /* 금색 밑줄 */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* [신규] 책 목록 그리드 (기존 main 스타일 이동) */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px; 
+}
+
+/* 책 표지 카드 스타일 */
+figure.book-card {
+    background-color: #fdfaf3; 
+    padding: 20px;
+    border-radius: 10px; 
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border: 1px solid #e0dacc; 
+    margin: 0; 
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+figure.book-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+}
+
+/* 책 표지 이미지 */
+.book-cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3; 
+    object-fit: cover; 
+    border-radius: 6px; 
+    display: block; 
+    border: 1px solid #e0dacc; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    background-color: #f0f0f0; 
+}
+
+/* 책 제목 (캡션) */
+figcaption {
+    text-align: center;
+    font-size: 1.0em;
+    font-weight: 600; 
+    color: #4a3c3a; 
+    margin-top: 15px;
+    line-height: 1.4;
+}
+figcaption span {
+    font-size: 0.85em;
+    font-weight: 400; 
+    color: #b08d57; 
+    cursor: pointer; 
+}
+figcaption span:hover {
+    text-decoration: underline; 
+}
+
+/* 링크 스타일 */
+a { 
+    color: #b08d57; 
+    text-decoration: none; 
+    font-weight: 500;
+    transition: color 0.3s ease; 
+}
+a:hover { 
+    color: #c9a771; 
+    text-decoration: underline;
+}
+
+/* 푸터 스타일 */
+footer { 
+    background-color: #3a2e2c; 
+    color: #c0bab2; 
+    text-align: center; 
+    padding: 2rem 1rem; 
+    margin-top: 40px; 
+    font-size: 0.9em; 
+    z-index: 5; 
+    border-top: 2px solid #b08d57; 
+}
+footer a { color: #fdfaf3; opacity: 0.8; }
+footer a:hover { opacity: 1; text-decoration: underline; }
+
+
+/* ============================================= */
+/* 모달 팝업창 스타일 */
+/* ============================================= */
+/* (이하 모달 관련 CSS는 이전과 완전히 동일합니다) */
+
+.modal-backdrop {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    display: flex; align-items: center; justify-content: center;
+    z-index: 1000; 
+    opacity: 1; visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.modal-backdrop.modal-hidden { opacity: 0; visibility: hidden; }
+
+.modal-content {
+    background-color: #fdfaf3; color: #4a3c3a;
+    border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 90%; max-width: 900px; padding: 2.5rem; 
+    position: relative; max-height: 90vh; overflow-y: auto; 
+    transform: scale(1); transition: transform 0.3s ease;
+}
+.modal-backdrop.modal-hidden .modal-content { transform: scale(0.9); }
+
+.modal-close-button {
+    position: absolute; top: 15px; right: 20px;
+    background: transparent; border: none; font-size: 2.5rem; 
+    color: #aaa; cursor: pointer; line-height: 1; padding: 0;
+}
+.modal-close-button:hover { color: #4a3c3a; }
+
+.modal-body { display: flex; gap: 30px; margin-top: 20px; }
+@media (max-width: 768px) { .modal-body { flex-direction: column; } }
+
+.modal-text { flex: 1.5; min-width: 0; }
+.modal-text h2 { 
+    color: #3a2e2c; border-bottom: 2px solid #e0dacc; 
+    padding-bottom: 15px; margin-top: 0; 
+    font-size: 2.2em; font-family: 'Playfair Display', serif; font-weight: 700;
+}
+.modal-text h3 { 
+    color: #3a2e2c; margin-top: 25px; font-size: 1.3em; 
+    font-weight: 600; border-bottom: 1px solid #f0ebe2; padding-bottom: 8px;
+}
+
+.modal-image { flex: 1; min-width: 0; }
+@media (min-width: 769px) { .modal-image { position: sticky; top: 0; } }
+.modal-image img { 
+    width: 100%; height: auto; border-radius: 10px;
+    aspect-ratio: 2 / 3; object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.modal-image a { display: block; border-radius: 10px; overflow: hidden; }
+.modal-image a img { transition: opacity 0.3s ease, transform 0.3s ease; }
+.modal-image a:hover img { opacity: 0.85; transform: scale(1.03); }
+.modal-image figcaption.image-caption {
+    display: block; text-align: center; font-size: 0.9em; 
+    color: #888; margin-top: 10px; font-style: italic;
+}
+
+.modal-text .book-intro { 
+    margin-bottom: 15px; padding: 10px 0; 
+    border-left: 4px solid #b08d57; padding-left: 15px; 
+    font-style: italic; font-size: 1.1em; 
+    background-color: #f9f5ed; border-radius: 4px;
+}
+.modal-text .book-info { 
+    display: grid; grid-template-columns: 100px 1fr; gap: 10px 15px; 
+    margin-left: 0; padding: 15px; margin-top: 20px; 
+    background-color: #f9f5ed; border-radius: 8px;
+}
+.modal-text .book-info dt { 
+    font-weight: 600; color: #6d5f5e; text-align: right; position: relative; 
+}
+.modal-text .book-info dt::after { 
+    content: ':'; position: absolute; right: -5px; color: #aaa; 
+}
+.modal-text .book-info dd { margin-left: 0; color: #4a3c3a; }
+
+/* 감상 읽기/수정 모드 스타일 */
+.impression-wrapper { margin-top: 10px; }
+.impression-wrapper:not(.edit-mode) .impression-edit-view { display: none; }
+.impression-wrapper.edit-mode .impression-read-view { display: none; }
+
+p.impression-display {
+    width: 100%; min-height: 100px; padding: 15px;
+    font-family: 'Noto Sans KR', sans-serif; font-size: 1em; line-height: 1.7;
+    border: 1px solid #e0dacc; border-left: 4px solid #b08d57; 
+    border-radius: 4px; background-color: #f9f5ed; 
+    font-style: italic; white-space: pre-wrap; word-break: break-word; 
+    margin-top: 10px;
+}
+p.impression-display:empty { display: none; }
+p.impression-display:empty + .edit-button { background-color: #b08d57; border-color: #b08d57; }
+p.impression-display:empty + .edit-button:hover { background-color: #c9a771; }
+
+.edit-button {
+    background-color: #4a3c3a; color: white; font-weight: bold; 
+    border: none; padding: 8px 16px; border-radius: 5px; 
+    cursor: pointer; margin-top: 10px; transition: background-color 0.3s ease;
+}
+.edit-button:hover { background-color: #6d5f5e; }
+
+.impression-textarea {
+    width: 100%; min-height: 150px; padding: 12px;
+    font-family: 'Noto Sans KR', sans-serif; font-size: 1em; line-height: 1.7;
+    border: 1px solid #e0dacc; border-radius: 8px; 
+    resize: vertical; margin-top: 10px; 
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.impression-textarea:focus {
+    border-color: #b08d57; box-shadow: 0 0 5px rgba(176,141,87,0.3); outline: none;
+}
+
+.save-button {
+    background-color: #b08d57; color: white; font-weight: bold; 
+    border: none; padding: 10px 18px; border-radius: 5px; 
+    cursor: pointer; margin-top: 10px; transition: background-color 0.3s ease;
+}
+.save-button:hover { background-color: #c9a771; }
+
+.save-feedback {
+    display: inline-block; margin-left: 10px; 
+    font-size: 0.9em; color: #28a745; font-weight: bold;
+}
